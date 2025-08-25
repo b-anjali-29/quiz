@@ -7,39 +7,28 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="container">
-
-  <!-- Start Screen -->
-  <div id="start-screen">
-    <h1>🌟 Welcome to the Quiz Challenge 🌟</h1>
-    <p>Test your skills across 4 sections: Arithmetic, Reasoning, Verbal, and General Knowledge.</p>
-    <button class="start-btn" id="startBtn">Start Quiz 🚀</button>
-  </div>
-
-  <!-- Quiz Screen -->
-  <div id="quiz-screen" class="hidden">
-    <div class="quiz-header">
-      <h2 id="section-heading"></h2>
-      <div class="timer" id="timer">00:00</div>
+  <div id="quiz-container">
+    <!-- Start Screen -->
+    <div id="start-screen">
+      <h1>Welcome to the Online Quiz</h1>
+      <button id="start-btn">Start Quiz</button>
     </div>
-    <h3 id="question-text"></h3>
-    <ul id="options"></ul>
-    <div class="btn-group">
-      <button class="prev-btn" id="prevBtn">⬅ Prev</button>
-      <button class="next-btn" id="nextBtn">Next ➡</button>
-      <button class="submit-btn" id="submitBtn">Submit ✅</button>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="hidden">
+      <h2 id="section-title"></h2>
+      <div id="timer">Time Left: 10:00</div>
+      <div id="question-container"></div>
+      <button id="next-btn">Next</button>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="results-screen" class="hidden">
+      <h2>Quiz Results</h2>
+      <div id="results-container"></div>
     </div>
   </div>
 
-  <!-- Result Screen -->
-  <div id="result-screen" class="hidden">
-    <h2>📊 Quiz Results</h2>
-    <p id="score"></p>
-    <div id="answers"></div>
-    <button class="start-btn" onclick="window.location.reload()">Restart 🔄</button>
-  </div>
-</div>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
